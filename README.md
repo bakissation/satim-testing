@@ -12,6 +12,8 @@ npm i -D @bakissation/satim-testing
 
 > A **test-only** tool — never wire it into production (it fabricates approvals).
 
+Version 2 goes with `@bakissation/satim` 3 and `@bakissation/tasdid` 2; keep version 1 with satim 2 and tasdid 1. List in your app each package you import: `satim`, `tasdid`, `dinar`.
+
 ## Why
 
 SATIM's `test2.satim.dz` is remote, gated behind certification credentials, and non-deterministic — useless for unit tests/CI. `satim-testing` is a local, deterministic double of the gateway, so payments get green tests like everything else.
