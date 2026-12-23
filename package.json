@@ -53,7 +53,7 @@
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
-    "@bakissation/satim": "^2.0.0 || ^3.0.0"
+    "@bakissation/satim": "^3.0.0"
   },
   "devDependencies": {
     "@bakissation/dinar": "^2.0.0",
